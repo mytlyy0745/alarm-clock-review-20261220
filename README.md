@@ -5,7 +5,7 @@ Entry for the make.fun competition
 
 ## Entry
 
-> ★☆☆☆☆ 6:30 shriek: flawless. Bedside glow: flawless. Snooze button: decorative. This clock doesn't wake me, it evicts me daily.
+> ★☆☆☆☆ 6:30 shriek: flawless. Glow: interrogation lamp. Snooze: decorative. It doesn't wake me — it evicts me daily, no notice.
 
 ## How to run
 
