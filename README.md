@@ -5,7 +5,7 @@ Entry for the make.fun competition
 
 ## Entry
 
-> ★☆☆☆☆ 6:30 shriek: flawless. Glow: interrogation lamp. Snooze: decorative. It doesn't wake me — it evicts me daily, no notice.
+> ★☆☆☆☆ 6:30 shriek: flawless. Glow: interrogation lamp. Snooze: decorative. It doesn't wake me — it evicts me daily, deposit kept.
 
 ## How to run
 

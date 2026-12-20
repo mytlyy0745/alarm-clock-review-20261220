@@ -10,7 +10,7 @@ import os
 ENTRY_TEXT = (
     "★☆☆☆☆ 6:30 shriek: flawless. Glow: interrogation lamp. "
     "Snooze: decorative. It doesn't wake me — it evicts me "
-    "daily, no notice."
+    "daily, deposit kept."
 )
 
 
